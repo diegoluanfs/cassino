@@ -1,0 +1,25 @@
+# HTTrack
+hts-cache/
+hts-log.txt
+hts-err.txt
+
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+.vs/
+
+# Temporary files
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
